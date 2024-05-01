@@ -1,8 +1,16 @@
 # Welcome to the BoardPick-server wiki 🎉
 
-<div align="center">
-<a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/BoardPick/BoardPick-server&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
-</div>
+
+## 목차
+[1. BoardPick의 기술 스택](##BoardPick의-기술-스택)
+
+[2. BoardPick의 기술적 고민](##BoardPick의-기술적-고민)
+
+[3. BoardPick의 API 설계](##BoardPick의-API-설계)
+
+[4. BoardPick의 DB 설계](##BoardPick의-DB-설계)
+
+[5. BoardPick의 바로가기](##BoardPick의-바로가기)
 
 <br/>
 
