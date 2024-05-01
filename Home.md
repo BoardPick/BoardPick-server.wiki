@@ -2,15 +2,15 @@
 
 
 ## 목차
-[1. BoardPick의 기술 스택](##boardpick의-기술-스택)
+[1. BoardPick의 기술 스택](#boardpick의-기술-스택)
 
-[2. BoardPick의 기술적 고민](##boardpick의-기술적-고민)
+[2. BoardPick의 기술적 고민](#boardpick의-기술적-고민)
 
-[3. BoardPick의 API 설계](##boardpick의-api-설계)
+[3. BoardPick의 API 설계](#boardpick의-api-설계)
 
-[4. BoardPick의 DB 설계](##boardpick의-db-설계)
+[4. BoardPick의 DB 설계](#boardpick의-db-설계)
 
-[5. BoardPick의 바로가기](##boardpick의-바로가기)
+[5. BoardPick의 바로가기](#boardpick의-바로가기)
 
 <br/>
 
