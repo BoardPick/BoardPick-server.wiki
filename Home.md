@@ -16,7 +16,7 @@
 
 ## BoardPick의 기술 스택
 
-<table align=center>
+<table>
     <thead>
         <tr>
             <th>category</th>
