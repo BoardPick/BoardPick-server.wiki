@@ -16,9 +16,6 @@
 
 ## BoardPick의 기술 스택
 
-
-## BoardPick의 API 설계
-test
 <table>
     <thead>
         <tr>
@@ -64,6 +61,7 @@ test
 ## BoardPick의 기술적 고민
 
 ## BoardPick의 API 설계
+[BoardPick RESTful API](https://velog.io/@tjdtna01/API-%EC%84%A4%EA%B3%84)
 
 ## BoardPick의 DB 설계
 
